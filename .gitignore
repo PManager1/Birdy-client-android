@@ -1,0 +1,69 @@
+
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+
+
+# IDE Ideas (Android Studio / IntelliJ)
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+.idea/dictionaries
+.idea/libraries
+.idea/caches
+
+# Gradle
+.gradle/
+build/
+capture/
+
+# Local configuration (IMPORTANT: Never commit this)
+local.properties
+
+# Log files
+*.log
+
+# Android Profiler
+*.hprof
+
+# External Native Build
+.externalNativeBuild/
+.cxx/
+
+# Mac system files
+.DS_Store
+
+
+
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
